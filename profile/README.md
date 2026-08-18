@@ -34,7 +34,7 @@ GitHub Action that runs the same schema-aware diff engine as a step in your CI. 
     spec: openapi.yaml
 ```
 
-Marketplace listing → *coming soon*. Source is stable and used in production today.
+**[Available on GitHub Marketplace →](https://github.com/marketplace/actions/monit-rs-openapi-diff)**
 
 ---
 
