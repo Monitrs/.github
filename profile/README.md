@@ -13,7 +13,8 @@
   <a href="https://monit.rs/blog">blog</a> ·
   <a href="https://monit.rs/changelog">public-API changelog</a> ·
   <a href="https://monit.rs/tools/openapi-diff">free diff tool</a> ·
-  <a href="https://bsky.app/profile/monit.rs">Bluesky</a>
+  <a href="https://bsky.app/profile/monit.rs">Bluesky</a> ·
+  <a href="https://infosec.exchange/@Monitrs">Mastodon</a>
 </p>
 
 ---
@@ -40,7 +41,7 @@ GitHub Action that runs the same schema-aware diff engine as a step in your CI. 
 
 ## What we track publicly
 
-- **[Live changelog of 28 public APIs](https://monit.rs/changelog)** — Stripe, GitHub, Vercel, Cloudflare, Supabase, OpenAI, and 22 more. Updated weekly. RSS available.
+- **[Live changelog of 47 public APIs](https://monit.rs/changelog)** — Stripe, GitHub, Vercel, Cloudflare, Supabase, OpenAI, and 41 more. Updated weekly. RSS available.
 - **[Public regressions archive](https://monit.rs/changes)** — real detected schema drift, anonymized before publication.
 - **[Blog](https://monit.rs/blog)** — data-driven writing about API stability and drift.
 
@@ -52,5 +53,7 @@ GitHub Action that runs the same schema-aware diff engine as a step in your CI. 
 - Email: hello@monit.rs
 - Support: support@monit.rs
 - Bluesky: [@monit.rs](https://bsky.app/profile/monit.rs)
+- Mastodon: [@Monitrs@infosec.exchange](https://infosec.exchange/@Monitrs)
+- Contact page: [monit.rs/contact](https://monit.rs/contact)
 
 *Operated by Zenofex LLC.*
